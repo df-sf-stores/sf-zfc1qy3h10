@@ -148,9 +148,11 @@ export const ProductPage = () => {
             <span className={styles.rule} aria-hidden="true">
               <span className={styles.ruleMark} />
             </span>
-            <p className={styles.stock} role="status">
-              {firstMissing ? t('shop.product.choose', { option: firstMissing.name }) : page.stock?.inStock ? t('shop.product.inStock') : t('shop.product.outOfStock')}
-            </p>
+            {firstMissing || typeof page.stock?.available === 'number' ? (
+              <p className={styles.stock} role="status">
+                {firstMissing ? t('shop.product.choose', { option: firstMissing.name }) : page.stock?.inStock ? t('shop.product.inStock') : t('shop.product.outOfStock')}
+              </p>
+            ) : null}
             {/* Every option (size, colour, type…) just above the quantity, even one with a single value. */}
             {page.options.length ? <Options page={page} /> : null}
             <BuyButtons page={page} />
