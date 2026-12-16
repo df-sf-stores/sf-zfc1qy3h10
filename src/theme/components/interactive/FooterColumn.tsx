@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, type ReactNode } from 'react'
-import { useMediaQuery } from '@dripfunnel/storefront-core/theme'
+import { useMediaQuery } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import styles from '../../styles/footer.module.css'
 

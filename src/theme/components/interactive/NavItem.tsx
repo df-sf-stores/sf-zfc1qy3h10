@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
-import { Link, useStorefront, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, type MenuItem } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import styles from '../../styles/header.module.css'
 

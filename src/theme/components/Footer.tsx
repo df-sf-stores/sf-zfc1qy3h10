@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentSettingsButton, Link, PoweredBy, StoreLogo, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentSettingsButton, Link, PoweredBy, StoreLogo, useStorefront } from '@shopevy/storefront-core/theme'
 import { DripFunnelLogo } from './DripFunnelLogo'
 import { cx } from './cx'
 import { FooterColumn } from './interactive/FooterColumn'

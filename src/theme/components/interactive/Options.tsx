@@ -1,6 +1,6 @@
 'use client'
 
-import { useStorefront, type ProductPage } from '@dripfunnel/storefront-core/theme'
+import { useStorefront, type ProductPage } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/product.module.css'
 
 /**

@@ -1,4 +1,4 @@
-import { Breadcrumbs, LegalNotices, Link, Price, useProduct, useProducts, useStorefront, type Product, type ProductPage as Page } from '@dripfunnel/storefront-core/theme'
+import { Breadcrumbs, LegalNotices, Link, Price, useProduct, useProducts, useStorefront, type Product, type ProductPage as Page } from '@shopevy/storefront-core/theme'
 import { BuyButtons, useWhatsAppAbout, WhatsAppIcon } from '../components/interactive/BuyButtons'
 import { Gallery } from '../components/interactive/Gallery'
 import { Options } from '../components/interactive/Options'

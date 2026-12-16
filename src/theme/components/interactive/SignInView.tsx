@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Checkbox, Form, Link, SubmitButton, TextField, useSignIn, useStorefront, type FieldProblem } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, Form, Link, SubmitButton, TextField, useSignIn, useStorefront, type FieldProblem } from '@shopevy/storefront-core/theme'
 import shop from '../../styles/shop.module.css'
 import styles from '../../styles/account.module.css'
 

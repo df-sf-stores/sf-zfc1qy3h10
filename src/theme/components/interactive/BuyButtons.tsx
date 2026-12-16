@@ -1,7 +1,7 @@
 'use client'
 
 import { useId, useRef, useState } from 'react'
-import { AddToCart, BuyNow, Link, TextField, useScrollProgress, useStorefront, type GiftRecipient, type ProductPage } from '@dripfunnel/storefront-core/theme'
+import { AddToCart, BuyNow, Link, TextField, useScrollProgress, useStorefront, type GiftRecipient, type ProductPage } from '@shopevy/storefront-core/theme'
 import { isPriced } from '../ProductCard'
 import { cx } from '../cx'
 import styles from '../../styles/product.module.css'

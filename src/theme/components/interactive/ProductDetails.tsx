@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { RichText, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { RichText, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/product.module.css'
 
 export type InfoRow = { key: string; label: string; value: string }

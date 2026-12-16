@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
-import { Image, usePointer, useStorefront, Video, type Photo, type VideoFile } from '@dripfunnel/storefront-core/theme'
+import { Image, usePointer, useStorefront, Video, type Photo, type VideoFile } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import styles from '../../styles/product.module.css'
 

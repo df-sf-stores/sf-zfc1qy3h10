@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-import { Link, SearchField, StoreLogo, useCart, useStorefront, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Link, SearchField, StoreLogo, useCart, useStorefront, type MenuItem } from '@shopevy/storefront-core/theme'
 import { searchFor } from './Header'
 import styles from '../../styles/drawer.module.css'
 

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Link, navigate, SearchField, StoreLogo, useCart, useCollections, useMenu, useStorefront, useWishlist, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Link, navigate, SearchField, StoreLogo, useCart, useCollections, useMenu, useStorefront, useWishlist, type MenuItem } from '@shopevy/storefront-core/theme'
 import { cx } from '../cx'
 import { Drawer } from './Drawer'
 import { NavItem } from './NavItem'

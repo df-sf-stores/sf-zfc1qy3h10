@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, Link, PreviewBanner, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, Link, PreviewBanner, useStorefront } from '@shopevy/storefront-core/theme'
 import { Footer } from './Footer'
 import { Header } from './interactive/Header'
 import styles from '../styles/layout.module.css'

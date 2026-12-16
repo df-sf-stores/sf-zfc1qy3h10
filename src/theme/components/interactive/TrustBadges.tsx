@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, type ReactNode } from 'react'
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/product.module.css'
 
 type Badge = { id: 'payments' | 'returns' | 'shipping'; title: string; body: string; href: string; icon: ReactNode }
