@@ -24,14 +24,14 @@ const Blocks = ({ text }: { text: string }) => (
 )
 
 export const PolicyPage = () => {
-  const { t } = useStorefront()
+  const { store, t } = useStorefront()
   const { path } = useLocation()
   const kind = kinds.find((k) => path === `/policies/${k}/` || path === `/policies/${k}`)
   const pages: Record<Kind, { title: string; body: string }> = {
-    terms: { title: t('policies.terms.title'), body: t('policies.terms.body') },
-    privacy: { title: t('policies.privacy.title'), body: t('policies.privacy.body') },
-    shipping: { title: t('policies.shipping.title'), body: t('policies.shipping.body') },
-    returns: { title: t('policies.returns.title'), body: t('policies.returns.body') },
+    terms: { title: t('policies.terms.title'), body: t('policies.terms.body', { store: store.name }) },
+    privacy: { title: t('policies.privacy.title'), body: t('policies.privacy.body', { store: store.name }) },
+    shipping: { title: t('policies.shipping.title'), body: t('policies.shipping.body', { store: store.name }) },
+    returns: { title: t('policies.returns.title'), body: t('policies.returns.body', { store: store.name }) },
     legal: { title: t('pages.policy.legal'), body: '' },
   }
   const page = kind ? pages[kind] : null

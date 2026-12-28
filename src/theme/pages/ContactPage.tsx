@@ -26,7 +26,7 @@ export const ContactPage = () => {
             <p className={about.visitLead}>{t('pages.about.visit.lead')}</p>
           </div>
           <div className={about.visitDetails}>
-            <p className={about.visitName}>{t('pages.about.visit.name')}</p>
+            <p className={about.visitName}>{store.name}</p>
             <dl className={styles.details}>
               {store.contactEmail ? (
                 <div className={styles.detail}>

@@ -50,6 +50,7 @@ export const StoreIcon = ({ className }: { className?: string }) => (
 export const Header = ({ overlay }: { overlay: boolean }) => {
   const { t } = useStorefront()
   const items = useNavItems()
+  const hasShopAll = items.some((item) => item.href === '/collections/all/')
   const { count } = useCart()
   const wishlist = useWishlist()
   const [searching, setSearching] = useState(false)
@@ -132,6 +133,7 @@ export const Header = ({ overlay }: { overlay: boolean }) => {
         </div>
       </div>
       <nav className={styles.nav} aria-label={t('common.nav.label')}>
+        {hasShopAll ? null : <NavItem item={{ id: 'shop-all', label: t('common.nav.shopAll'), href: '/collections/all/', children: [] }} />}
         {items.map((item) => (
           <NavItem key={item.id} item={item} />
         ))}

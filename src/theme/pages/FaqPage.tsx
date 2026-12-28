@@ -24,7 +24,7 @@ const groupsOf = (text: string): Group[] =>
 export const FaqPage = () => {
   const { store, t } = useStorefront()
   const address = store.address ? [store.address.street, store.address.city, store.address.region, store.address.postal].filter(Boolean).join(', ') : ''
-  const body = t('faq.body', { phone: store.contactPhone ?? '', email: store.contactEmail ?? '', store: t('pages.about.visit.name'), address })
+  const body = t('faq.body', { phone: store.contactPhone ?? '', email: store.contactEmail ?? '', store: store.name, address })
   return (
     <Layout>
       <header className={policy.band}>

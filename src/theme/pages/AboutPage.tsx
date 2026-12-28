@@ -34,9 +34,9 @@ export const AboutPage = () => {
     <Layout>
       <section className={styles.hero}>
         <p className={styles.heroEyebrow}>{t('pages.about.eyebrow')}</p>
-        <h1 className={styles.heroTitle}>{t('pages.about.title')}</h1>
+        <h1 className={styles.heroTitle}>{t('pages.about.title', { store: store.name })}</h1>
         <Ornament className={styles.heroOrnament} />
-        <p className={styles.heroLead}>{t('pages.about.lead')}</p>
+        <p className={styles.heroLead}>{t('pages.about.lead', { store: store.name })}</p>
       </section>
       <div className={home.templeBorder} />
       <section className={styles.story}>
@@ -53,7 +53,7 @@ export const AboutPage = () => {
           <h2 className={styles.heading}>
             {t('pages.about.story.title')} <em className={styles.accent}>{t('pages.about.story.accent')}</em>
           </h2>
-          <p className={styles.lead}>{t('pages.about.story.first')}</p>
+          <p className={styles.lead}>{t('pages.about.story.first', { store: store.name })}</p>
           <p className={styles.body}>{t('pages.about.story.second')}</p>
         </div>
       </section>
@@ -61,7 +61,7 @@ export const AboutPage = () => {
         <div className={styles.promiseHead}>
           <p className={styles.eyebrow}>{t('pages.about.promise.eyebrow')}</p>
           <h2 className={styles.heading}>{t('pages.about.promise.title')}</h2>
-          <p className={styles.body}>{t('pages.about.promise.body')}</p>
+          <p className={styles.body}>{t('pages.about.promise.body', { store: store.name })}</p>
         </div>
         <ul className={styles.values}>
           <Value title={t('pages.about.promise.designs.title')} body={t('pages.about.promise.designs.body')}>
@@ -88,7 +88,7 @@ export const AboutPage = () => {
               <p className={styles.visitLead}>{t('pages.about.visit.lead')}</p>
             </div>
             <div className={styles.visitDetails}>
-              <p className={styles.visitName}>{t('pages.about.visit.name')}</p>
+              <p className={styles.visitName}>{store.name}</p>
               {address ? <p className={styles.visitAddress}>{address}</p> : null}
               <ul className={styles.contacts}>
                 {store.contactPhone ? <li className={styles.contact}>{store.contactPhone}</li> : null}
@@ -105,7 +105,7 @@ export const AboutPage = () => {
       ) : null}
       <div className={cx(home.templeBorder, home.templeBorderFlip)} />
       <section className={styles.closing}>
-        <p className={styles.closingText}>{t('pages.about.closing')}</p>
+        <p className={styles.closingText}>{t('pages.about.closing', { store: store.name })}</p>
       </section>
     </Layout>
   )
